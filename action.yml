@@ -45,7 +45,7 @@ runs:
   using: composite
   steps:
     - id: install
-      uses: ractive/release-workflows/setup@d69f242378f228560fdf2fb7ce851c2d8fb6a11e # v0.8.1
+      uses: ractive/release-workflows/setup@e481d39debc964c304c97327982d28431bc9604a # v0.8.2
       with:
         repo: ractive/ff-rdp
         version: ${{ inputs.version }}
